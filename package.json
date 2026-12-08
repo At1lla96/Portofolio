@@ -1,0 +1,26 @@
+{
+  "name": "portofolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "images": "node tools/images.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter-tight": "^5.2.8",
+    "@fontsource/anton": "^5.2.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.2",
+    "ejs": "^7.0.2",
+    "sharp": "^0.34.4",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.4"
+  }
+}

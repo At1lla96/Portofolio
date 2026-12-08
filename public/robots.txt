@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://at1lla96.github.io/Portofolio/sitemap.xml
